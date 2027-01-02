@@ -1,1 +1,54 @@
-{"apps":[{"id":"com.aistudio.battlelands.rvkqmx","name":"Pro Royale","developer":"Pro Gaming LLC","category":"Games","description":"Drop in. Loot up. Be the last one standing.\n\nPro Royale is a fast, colorful 2.5D battle royale where 30 fighters clash on a tropical and desert island. Parachute in, grab gear and survive the closing storm.\n\nGAME MODES\n• Solo, Duo and Squad against bots, no sign-in needed\n• Online public and private rooms\n• Online co-op with friends against AI squads\n\nBATTLE YOUR WAY\n• 8 weapons, from fists to sniper, minigun and bazooka\n• 2 island maps, including Mega Island 2X\n• Supply drops, stealth bushes and squad revives\n\nMAKE IT YOURS\nUnlock 8 character skins and 8 elimination flags with coins earned in matches.\n\nPLAY TOGETHER\nSign in with Google to add friends, send room invites, save your profile and climb the leaderboards.","versionCode":2,"versionName":"1.1","size":"34 MB","icon":"https://github.com/ProGamingLLC/prostore-catalog/releases/download/pro-royale-1.1/pro-royale-icon.png","apk":"https://github.com/ProGamingLLC/prostore-catalog/releases/download/pro-royale-1.1/Pro_Royale.apk","sha256":"63a952bdb0ac0d5ea82fb388c9645dc5c4e4b12cd2e335318553b3608c56a933"}]}
+{
+ "apps": [
+  {
+   "id": "com.aistudio.battlelands.rvkqmx",
+   "name": "Pro Royale",
+   "developer": "Pro Gaming LLC",
+   "category": "Games",
+   "description": "Drop in. Loot up. Be the last one standing.\n\nPro Royale is a fast, colorful 2.5D battle royale where 30 fighters clash on a tropical and desert island. Parachute in, grab gear and survive the closing storm.\n\nGAME MODES\n• Solo, Duo and Squad against bots, no sign-in needed\n• Online public and private rooms\n• Online co-op with friends against AI squads\n\nBATTLE YOUR WAY\n• 8 weapons, from fists to sniper, minigun and bazooka\n• 2 island maps, including Mega Island 2X\n• Supply drops, stealth bushes and squad revives\n\nMAKE IT YOURS\nUnlock 8 character skins and 8 elimination flags with coins earned in matches.\n\nPLAY TOGETHER\nSign in with Google to add friends, send room invites, save your profile and climb the leaderboards.",
+   "versionCode": 2,
+   "versionName": "1.1",
+   "size": "34 MB",
+   "icon": "https://github.com/ProGamingLLC/prostore-catalog/releases/download/pro-royale-1.1/pro-royale-icon.png",
+   "apk": "https://github.com/ProGamingLLC/prostore-catalog/releases/download/pro-royale-1.1/Pro_Royale.apk",
+   "sha256": "63a952bdb0ac0d5ea82fb388c9645dc5c4e4b12cd2e335318553b3608c56a933",
+   "requiredOs": "Android 7.0 and up",
+   "permissions": [
+    "Internet",
+    "Access network state",
+    "Use biometric",
+    "Use fingerprint",
+    "Read gservices"
+   ],
+   "updated": "27 Dec 2026",
+   "released": "27 Dec 2026",
+   "featured": true
+  },
+  {
+   "id": "com.progaming.prostore",
+   "name": "ProStore",
+   "developer": "Pro Gaming LLC",
+   "category": "Tools",
+   "description": "The official store of Pro Gaming LLC.",
+   "versionCode": 10,
+   "versionName": "1.2",
+   "size": "83 KB",
+   "whatsNew": "• New Game info and App info section",
+   "updated": "2 Jan 2027",
+   "released": "28 Dec 2026",
+   "icon": "https://github.com/ProGamingLLC/prostore-catalog/releases/download/prostore-1.2/prostore-icon.png",
+   "apk": "https://github.com/ProGamingLLC/prostore-catalog/releases/download/prostore-1.2/ProStore.apk",
+   "sha256": "283befe682dd3f6c92c010cf1840d9ca26ead92946e17e88e45a93663b3c6611",
+   "requiredOs": "Android 6.0 and up",
+   "permissions": [
+    "Internet",
+    "Request install packages",
+    "Query all packages",
+    "Post notifications",
+    "Update packages without user action",
+    "Receive boot completed",
+    "Access network state"
+   ]
+  }
+ ]
+}
